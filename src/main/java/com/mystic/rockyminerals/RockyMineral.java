@@ -7,6 +7,7 @@ import com.mystic.rockyminerals.compat.projecte.ProjectECompat;
 import com.mystic.rockyminerals.configs.RockyMineralConfigs;
 import com.mystic.rockyminerals.datagen.MineralProviders;
 import com.mystic.rockyminerals.dynamicpack.ClientDynamicResourcesHandler;
+import com.mystic.rockyminerals.dynamicpack.ServerDynamicResourcesHandler;
 import com.mystic.rockyminerals.registry.Init;
 import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
 import net.mehvahdjukaar.moonlight.api.set.BlockSetAPI;
@@ -34,6 +35,8 @@ public class RockyMineral {
         if (ModList.get().isLoaded("projecte")) {
             context.getModEventBus().addListener(ProjectECompat::init);
         }
+
+        ServerDynamicResourcesHandler.INSTANCE.register();
 
         if (PlatHelper.getPhysicalSide().isClient()) {
             ClientDynamicResourcesHandler.getInstance().register();

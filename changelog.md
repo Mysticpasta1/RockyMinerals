@@ -1,5 +1,3 @@
 ### NEW: 
-- Fixed lamp recipe being used for mossy variant 
-- Added mossy variant recipe
-- Switch glowstone dust to a glowstone block in the regular lamp recipe
-- Fixed EMC values to be more inline with vanilla game
+- Added Forge config options to control rock and mineral worldgen rarity (veins per chunk and vein size)
+- Made jadeite much rarer in the Nether
